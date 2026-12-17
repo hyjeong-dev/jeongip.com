@@ -94,6 +94,10 @@
   .contact p{margin:0 0 10px;color:var(--ink-2)}
   .contact .mail{font-size:clamp(20px,4.4vw,26px);font-weight:600;letter-spacing:-0.01em}
   .contact .more{margin:14px 0 0;font-size:15px}
+  .more-notes{margin-top:22px}
+  .more-notes summary{cursor:pointer;color:var(--blue);font-size:16px;font-weight:500;width:fit-content}
+  .more-notes summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
+  .more-notes[open] summary{margin-bottom:22px}
   footer{border-top:1px solid var(--rule);padding:20px 0 40px;font-size:13.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   @media (min-width:960px){
     .page{padding:0 40px}
@@ -131,7 +135,7 @@
       <p class="name"><b>정호영</b>변리사</p>
       <h1><span class="nw">회사가 잘되는 방향으로</span> <span class="nw">IP를 설계하고,</span><br> <span class="nw">중요한 권리는</span> <span class="nw">직접 만듭니다.</span></h1>
       <div class="hero-cols">
-        <p class="lead"><span class="s"><span class="nw">루닛(의료 AI)과</span> <span class="nw">리벨리온(AI 반도체)에서</span> 7년&nbsp;반&nbsp;동안 사내&nbsp;IP를&nbsp;맡았습니다.</span><span class="s">두 회사가 투자를 받고 글로벌 파트너십을 맺는 동안 투자사와 파트너의 IP&nbsp;검증에&nbsp;대응했습니다.</span><span class="s">루닛에서는 <span class="nw">기술성평가(2021년, 두 기관 AA·AA)의</span> IP 부분을 맡아 평가 자료를 쓰고 발표와 질의응답을 했으며, 이어진 실사에&nbsp;대응했습니다.</span><span class="s">지금은 정아이피에서 스타트업의 IP&nbsp;전략과 실행을&nbsp;자문합니다.</span></p>
+        <p class="lead"><span class="s">출원, 공개, 영업비밀 가운데 회사에 이로운 쪽을 권하고, 출원하지 말자는 의견도&nbsp;드립니다.</span><span class="s"><span class="nw">루닛(의료 AI)과</span> <span class="nw">리벨리온(AI 반도체)에서</span> 7년&nbsp;반&nbsp;동안 사내&nbsp;IP를&nbsp;맡았고,</span><span class="s">투자 실사와 루닛 <span class="nw">기술성평가(2021년, 두 기관 AA·AA)의</span> IP&nbsp;부분에&nbsp;대응했습니다.</span><span class="s">지금은 정아이피에서 스타트업의 IP&nbsp;전략과 실행을&nbsp;자문합니다.</span></p>
         <div class="biblio" aria-label="요약">
       <dl>
         <div class="row"><dt>사무소</dt><dd>정아이피 Jeong IP</dd></div>
@@ -143,45 +147,20 @@
     </div>
       </div>
     </div>
-    <section aria-labelledby="h-notes">
-      <h2 id="h-notes">글</h2>
-      <ul class="notes">
-        <li>
-          <a href="/notes/startup-patent-risks/">스타트업이 미리 봐야 할 특허 위험 세 가지: 남의 선출원, 자기 특허의 무효, 미국&nbsp;수입금지</a>
-          <p>조사한 뒤에 공개되는 남의 출원, 권리를 쓰는 순간 시험받는 자기 특허, 미국 ITC 수입금지와 미리 할&nbsp;일.</p>
-          <p class="date"><time datetime="2026-12-04">2026년 12월 4일</time></p>
-        </li>
-        <li>
-          <a href="/notes/patent-startup-evidence/">특허가 스타트업에 실제로 도움이 될까: 연구가 보여 주는 것과 보여 주지 않는&nbsp;것</a>
-          <p>인과로 확인된 첫 특허의 효과, 많이 인용되는 배수의 실제 뜻, 업종과 기술마다 다른 특허의&nbsp;역할.</p>
-          <p class="date"><time datetime="2026-11-10">2026년 11월 10일</time></p>
-        </li>
-        <li>
-          <a href="/notes/tech-assessment-reform-ip/">2026년 기술성평가 개편안으로 IP 준비에서 달라지는&nbsp;것</a>
-          <p>기술성평가 개편안 요약과 현행 운영지침 대조, IP 준비에서 달라지는 다섯 가지, 평가 시점을 정하는 세&nbsp;가지&nbsp;질문.</p>
-          <p class="date"><time datetime="2026-10-26">2026년 10월 26일</time></p>
-        </li>
-        <li>
-          <a href="/notes/ai-invention-patent/">AI 발명은 특허를 받을 수 있을까: AI 스타트업이 특허와 영업비밀을 나누는&nbsp;기준</a>
-          <p>AI 발명의 특허 요건, 빨리 바뀌는 AI 기술에서 특허의 의미, 특허와 영업비밀을 나누는 기준, AI를 쓴 발명의&nbsp;발명자.</p>
-          <p class="date"><time datetime="2026-10-21">2026년 10월 21일</time></p>
-        </li>
-        <li>
-          <a href="/notes/ip-red-flags/">투자 전 IP 실사에서 확인할 레드&nbsp;플래그</a>
-          <p>후기 라운드 VC·CVC·PE·인수 담당자를 위한 레드 플래그와 투자계약 반영, 인수·합병에서 확인할&nbsp;것.</p>
-          <p class="date"><time datetime="2026-10-18">2026년 10월 18일</time></p>
-        </li>
-        <li>
-          <a href="/notes/tech-assessment-ip/">기술특례상장 기술성평가에서 평가기관이 특허로 확인하는&nbsp;것</a>
-          <p>평가기관이 요청하는 IP 자료, 점수를 가르는 것, 분쟁 대비, 준비 일정과 1년이 남지&nbsp;않았을&nbsp;때&nbsp;할&nbsp;일.</p>
-          <p class="date"><time datetime="2026-10-17">2026년 10월 17일</time></p>
-        </li>
-        <li>
-          <a href="/notes/ip-due-diligence/">시리즈 A·B 투자 실사에서 투자사가 묻는 IP&nbsp;질문과 미리 준비할 자료</a>
-          <p>투자사가 요청하는 IP 자료, 단계별로 달라지는 질문, 자주 비어 있는 서류, 실사 전에 해&nbsp;둘&nbsp;일.</p>
-          <p class="date"><time datetime="2026-10-17">2026년 10월 17일</time></p>
-        </li>
+    <section aria-labelledby="h-work">
+      <h2 id="h-work">하는 일</h2>
+      <ul class="work">
+        <li><strong>IP 전략과 포트폴리오 계획</strong><span>기술, 제품, 투자 단계에 맞춰 무엇을 출원하고 무엇을 영업비밀로 둘지, 언제 어느&nbsp;국가에서 권리를 갖출지&nbsp;정합니다.</span></li>
+        <li><strong>미국 특허와 침해 검토</strong><span>영문 명세서와 미국 청구항을 직접 쓰고 미국 심사에&nbsp;대응합니다. 타사 특허의 침해 여부 검토, 회피설계, 경고장&nbsp;대응을&nbsp;맡습니다.</span></li>
+        <li><strong>투자 실사·기술특례상장 대비</strong><span>투자사와 기술성평가기관이 묻는 IP&nbsp;질문에&nbsp;답할 자료와 권리 상태를&nbsp;정리합니다.</span></li>
+        <li><strong>발명 제도와 권리 관계 정리</strong><span>발명 접수·보상 제도를 만들고, <span class="nw">공동연구·겸직·정부과제의</span> 권리 귀속과 계약의 IP&nbsp;조항, 입사·퇴사 서약을&nbsp;정리합니다.</span></li>
       </ul>
+    </section>
+    <section aria-labelledby="h-how" class="prose">
+      <h2 id="h-how">일하는 방식</h2>
+      <p><span class="s">IP&nbsp;판단이 경영 판단과 어긋나지&nbsp;않도록, 대표와 직접 논의하며&nbsp;일합니다.</span></p>
+      <p><span class="s">저는 회사 안쪽 자리(사내변리사 역할)에서&nbsp;일합니다.</span><span class="s">출원은 지금 대리인이 계속 맡으셔도&nbsp;됩니다.</span><span class="s">해외 출원까지 갈 중요한 건은 출원과 심사 대응을 직접 맡을 수&nbsp;있습니다.</span></p>
+      <p><span class="s">들어오는 의뢰만 처리하지 않고, 사내변리사로 일하던 방식 그대로 회사 일정에 맞춰 무엇을&nbsp;언제&nbsp;할지 먼저 정리하고 함께&nbsp;챙깁니다.</span><span class="s">시간 단위로&nbsp;일합니다.</span><span class="s">일이 꾸준히 있으면 매달 시간을 정해 두고 맡기실 수도&nbsp;있습니다.</span></p>
     </section>
     <section aria-labelledby="h-career">
       <h2 id="h-career">경력</h2>
@@ -216,6 +195,51 @@
         </li>
       </ol>
     </section>
+    <section aria-labelledby="h-notes">
+      <h2 id="h-notes">글</h2>
+      <ul class="notes">
+        <li>
+          <a href="/notes/startup-patent-risks/">스타트업이 미리 봐야 할 특허 위험 세 가지: 남의 선출원, 자기 특허의 무효, 미국&nbsp;수입금지</a>
+          <p>조사한 뒤에 공개되는 남의 출원, 권리를 쓰는 순간 시험받는 자기 특허, 미국 ITC 수입금지와 미리 할&nbsp;일.</p>
+          <p class="date"><time datetime="2026-12-04">2026년 12월 4일</time></p>
+        </li>
+        <li>
+          <a href="/notes/patent-startup-evidence/">특허가 스타트업에 실제로 도움이 될까: 연구가 보여 주는 것과 보여 주지 않는&nbsp;것</a>
+          <p>인과로 확인된 첫 특허의 효과, 많이 인용되는 배수의 실제 뜻, 업종과 기술마다 다른 특허의&nbsp;역할.</p>
+          <p class="date"><time datetime="2026-11-10">2026년 11월 10일</time></p>
+        </li>
+        <li>
+          <a href="/notes/tech-assessment-reform-ip/">2026년 기술성평가 개편안으로 IP 준비에서 달라지는&nbsp;것</a>
+          <p>기술성평가 개편안 요약과 현행 운영지침 대조, IP 준비에서 달라지는 다섯 가지, 평가 시점을 정하는 세&nbsp;가지&nbsp;질문.</p>
+          <p class="date"><time datetime="2026-10-26">2026년 10월 26일</time></p>
+        </li>
+      </ul>
+      <details class="more-notes">
+        <summary>글 더 보기</summary>
+        <ul class="notes">
+        <li>
+          <a href="/notes/ai-invention-patent/">AI 발명은 특허를 받을 수 있을까: AI 스타트업이 특허와 영업비밀을 나누는&nbsp;기준</a>
+          <p>AI 발명의 특허 요건, 빨리 바뀌는 AI 기술에서 특허의 의미, 특허와 영업비밀을 나누는 기준, AI를 쓴 발명의&nbsp;발명자.</p>
+          <p class="date"><time datetime="2026-10-21">2026년 10월 21일</time></p>
+        </li>
+        <li>
+          <a href="/notes/ip-red-flags/">투자 전 IP 실사에서 확인할 레드&nbsp;플래그</a>
+          <p>후기 라운드 VC·CVC·PE·인수 담당자를 위한 레드 플래그와 투자계약 반영, 인수·합병에서 확인할&nbsp;것.</p>
+          <p class="date"><time datetime="2026-10-18">2026년 10월 18일</time></p>
+        </li>
+        <li>
+          <a href="/notes/tech-assessment-ip/">기술특례상장 기술성평가에서 평가기관이 특허로 확인하는&nbsp;것</a>
+          <p>평가기관이 요청하는 IP 자료, 점수를 가르는 것, 분쟁 대비, 준비 일정과 1년이 남지&nbsp;않았을&nbsp;때&nbsp;할&nbsp;일.</p>
+          <p class="date"><time datetime="2026-10-17">2026년 10월 17일</time></p>
+        </li>
+        <li>
+          <a href="/notes/ip-due-diligence/">시리즈 A·B 투자 실사에서 투자사가 묻는 IP&nbsp;질문과 미리 준비할 자료</a>
+          <p>투자사가 요청하는 IP 자료, 단계별로 달라지는 질문, 자주 비어 있는 서류, 실사 전에 해&nbsp;둘&nbsp;일.</p>
+          <p class="date"><time datetime="2026-10-17">2026년 10월 17일</time></p>
+        </li>
+        </ul>
+      </details>
+    </section>
     <section aria-labelledby="h-public">
       <h2 id="h-public">대외 활동</h2>
       <ul class="plain">
@@ -225,23 +249,8 @@
         <li><span>특허청 특허법 개정 추진 협의회&nbsp;위원</span><span class="yr">2020</span></li>
       </ul>
     </section>
-    <section aria-labelledby="h-work">
-      <h2 id="h-work">하는 일</h2>
-      <ul class="work">
-        <li><strong>IP 전략과 포트폴리오 계획</strong><span>기술, 제품, 투자 단계에 맞춰 무엇을 출원하고 무엇을 영업비밀로 둘지, 언제 어느&nbsp;국가에서 권리를 갖출지&nbsp;정합니다.</span></li>
-        <li><strong>미국 권리화와 특허 분석</strong><span>영문 명세서와 미국 청구항을 직접 쓰고 미국 심사에&nbsp;대응합니다. 타사 특허의 침해 여부 검토, 회피설계, 경고장&nbsp;대응을&nbsp;맡습니다.</span></li>
-        <li><strong>투자 실사·기술특례상장 대비</strong><span>투자사와 기술성평가기관이 묻는 IP&nbsp;질문에&nbsp;답할 자료와 권리 상태를&nbsp;정리합니다.</span></li>
-        <li><strong>발명 제도와 권리 관계 정리</strong><span>발명 접수·보상 제도를 만들고, <span class="nw">공동연구·겸직·정부과제의</span> 권리 귀속과 계약의 IP&nbsp;조항, 입사·퇴사 서약을&nbsp;정리합니다.</span></li>
-      </ul>
-    </section>
-    <section aria-labelledby="h-how" class="prose">
-      <h2 id="h-how">일하는 방식</h2>
-      <p><span class="s">IP&nbsp;판단이 경영 판단과 어긋나지&nbsp;않도록, 대표와 직접 논의하며&nbsp;일합니다.</span><span class="s">출원, 공개, 영업비밀 가운데 회사에 이로운 쪽을 권하고, 출원하지 말자는 의견도&nbsp;드립니다.</span></p>
-      <p><span class="s">저는 회사 안쪽 자리(사내변리사 역할)에서&nbsp;일합니다.</span><span class="s">출원은 지금 대리인이 계속 맡으셔도&nbsp;됩니다.</span><span class="s">해외 출원까지 갈 중요한 건은 출원과 심사 대응을 직접 맡을 수&nbsp;있습니다.</span></p>
-      <p><span class="s">들어오는 의뢰만 처리하지 않고, 사내변리사로 일하던 방식 그대로 회사 일정에 맞춰 무엇을&nbsp;언제&nbsp;할지 먼저 정리하고 함께&nbsp;챙깁니다.</span><span class="s">시간 단위로&nbsp;일합니다.</span><span class="s">일이 꾸준히 있으면 매달 시간을 정해 두고 맡기실 수도&nbsp;있습니다.</span></p>
-    </section>
     <div class="contact-wrap"><div class="contact" id="contact">
-      <p>문의는 메일로 주세요.</p>
+      <p><span class="s">투자 실사나 기술성평가, 제품 출시, 해외 진출을 앞두고 계시거나 새 기술의 보호 방법을 정해야 할 때 메일&nbsp;주세요.</span><span class="s">범위를 정한 뒤 예상 시간을 먼저&nbsp;말씀드립니다.</span></p>
       <a class="mail" href="mailto:contact@jeongip.com">contact@jeongip.com</a>
       <p class="more">경력은 <a href="https://www.linkedin.com/in/hoyoungjeong/" rel="me noopener" target="_blank">링크드인</a>에서도 보실 수 있습니다.</p>
     </div></div>
